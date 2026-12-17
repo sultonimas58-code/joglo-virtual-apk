@@ -1,0 +1,16 @@
+{
+  "appId": "com.joglo.virtual",
+  "appName": "JOGLO Virtual",
+  "webDir": "www",
+  "server": {
+    "url": "https://joglo-virtual-vercel.netlify.app",
+    "androidScheme": "https",
+    "allowNavigation": ["joglo-virtual-vercel.netlify.app", "*.netlify.app", "meta.ai", "manus.im"]
+  },
+  "android": {
+    "backgroundColor": "#0b1416",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "backgroundColor": "#0b1416"
+}
